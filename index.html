@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090d16" />
+
+    <title>Trần Việt Anh — Giới Thiệu & Trung Tâm Hỗ Trợ Kho Code 24/7</title>
+    <meta
+      name="description"
+      content="Trang giới thiệu tác giả Trần Việt Anh (VanhCodes), hướng dẫn mua source code tự động 24/7 qua VietQR tại shopcodevanh.vercel.app và hỗ trợ kỹ thuật trực tiếp."
+    />
+    <meta name="author" content="Trần Việt Anh" />
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://vanhloveit.netlify.app/" />
+    <meta
+      property="og:title"
+      content="Trần Việt Anh · VanhCodes — Giới Thiệu & Hỗ Trợ Kho Code 24/7"
+    />
+    <meta
+      property="og:description"
+      content="Hướng dẫn thanh toán tự động qua VietQR, tra cứu đơn hàng bằng mã PIN và liên hệ hỗ trợ kỹ thuật trực tiếp."
+    />
+    <meta property="og:image" content="avatar.jpg" />
+
+    <link rel="icon" href="avatar.jpg" type="image/jpeg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="layout-container">
+      <!-- Navigation Bar -->
+      <header class="navbar">
+        <a href="#" class="brand">
+          <span class="brand-icon"
+            ><i class="fa-solid fa-code"></i
+          ></span>
+          <span class="brand-text">
+            <span class="brand-name">Vanh Love IT</span>
+            <span class="brand-sub">VanhCodes · Support Hub</span>
+          </span>
+        </a>
+
+        <div class="nav-right">
+          <button
+            class="cmd-trigger-btn"
+            id="cmdTriggerBtn"
+            type="button"
+            aria-label="Mở Menu Nhanh"
+          >
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <span>Tìm nhanh</span>
+            <kbd>Ctrl K</kbd>
+          </button>
+          <div class="status-indicator">
+            <span class="dot"></span>
+            <span class="status-txt">Hệ thống Auto 24/7</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="tag-label">
+          <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+          <span>TRẦN VIỆT ANH • VANHCODES</span>
+        </div>
+        <h1 class="hero-title">
+          Giới thiệu &amp; <br /><span class="highlight-text"
+            >Trung tâm hỗ trợ khách hàng</span
+          >
+        </h1>
+        <p class="hero-sub">
+          Chào bạn! Mình là <strong>Trần Việt Anh (Vanh)</strong> — người trực
+          tiếp thiết kế và vận hành <strong>Kho Code Tự Động 24/7</strong> tại
+          <code>shopcodevanh.vercel.app</code>. Dưới đây là hướng dẫn chi tiết
+          cách nhận source code tự động qua VietQR, cách tự tra cứu lại đơn hàng
+          bằng mã PIN và kênh liên hệ hỗ trợ kỹ thuật trực tiếp.
+        </p>
+
+        <!-- 3 Ô Thống Kê Nhanh -->
+        <div class="quick-stats">
+          <div class="stat-box">
+            <span class="stat-val">3 Giây</span>
+            <span class="stat-lbl"
+              >Tự động mở khóa file .ZIP sau khi chuyển khoản VietQR</span
+            >
+          </div>
+          <div class="stat-box">
+            <span class="stat-val">24/7</span>
+            <span class="stat-lbl"
+              >Đối soát tự động qua SePay, không cần chờ duyệt tay</span
+            >
+          </div>
+          <div class="stat-box">
+            <span class="stat-val">100%</span>
+            <span class="stat-lbl"
+              >Bảo hành link tải &amp; hỗ trợ khi ghi nhầm nội dung CK</span
+            >
+          </div>
+        </div>
+
+        <div class="hero-cta-wrapper">
+          <div class="hero-cta-group">
+            <a
+              href="https://shopcodevanh.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary"
+            >
+              <i class="fa-solid fa-store" aria-hidden="true"></i> Mở Kho Code
+              Tự Động
+            </a>
+            <a
+              href="https://zalo.me/0388838940"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-secondary"
+            >
+              <i class="fa-solid fa-comment-dots" aria-hidden="true"></i> Nhắn
+              Zalo Hỗ Trợ
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 01: Giới thiệu sản phẩm & dịch vụ -->
+      <section class="section-container" id="about">
+        <div class="section-tag">01 • DỊCH VỤ</div>
+        <h2 class="section-title">Mình cung cấp những gì?</h2>
+
+        <div class="services-grid">
+          <article class="srv-card">
+            <div class="srv-icon">
+              <i class="fa-solid fa-box-open" aria-hidden="true"></i>
+            </div>
+            <h3>Kho Source Code Tự Động</h3>
+            <p>
+              Tổng hợp các bộ template web quà tặng dịp lễ (Giáng sinh, Tết,
+              20/10, Sinh nhật, Kỷ yếu), web tỏ tình, hiệu ứng 3D, trang
+              Bio/Portfolio và công cụ Python.
+            </p>
+            <div class="srv-points">
+              <span>Có sẵn nhiều mẫu miễn phí (0đ) tải ngay</span>
+              <span>Mở khóa code VIP tự động qua VietQR</span>
+              <span>File nén .ZIP đầy đủ HTML, CSS, JS, Ảnh &amp; Nhạc</span>
+              <span>Cấu trúc gọn gàng, dễ tự thay ảnh và lời chúc</span>
+            </div>
+          </article>
+
+          <article class="srv-card">
+            <div class="srv-icon">
+              <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+            </div>
+            <h3>Chỉnh Sửa &amp; Thiết Kế Theo Yêu Cầu</h3>
+            <p>
+              Nếu bạn dùng điện thoại, không có máy tính hoặc chưa quen chỉnh
+              code, mình nhận hỗ trợ thay sẵn ảnh, đổi nhạc nền và xuất bản link
+              web trọn gói.
+            </p>
+            <div class="srv-points">
+              <span>Thay nội dung, hình ảnh, nhạc nền theo yêu cầu</span>
+              <span>Tạo sẵn link web online và mã QR để tặng ngay</span>
+              <span>Nhận thiết kế mới Landing Page &amp; Portfolio</span>
+              <span>Tối ưu hiển thị mượt mà trên mọi điện thoại</span>
+            </div>
+          </article>
+
+          <article class="srv-card">
+            <div class="srv-icon">
+              <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+            </div>
+            <h3>Cam Kết &amp; Bảo Hành Đơn Hàng</h3>
+            <p>
+              Mọi đơn hàng đều có mã vận đơn và mã PIN 4 số lưu trên hệ thống
+              Cloud. Cam kết hỗ trợ nhanh chóng nếu bạn gặp sự cố khi thanh toán
+              hoặc tải file.
+            </p>
+            <div class="srv-points">
+              <span>Source code chạy chuẩn 100% như video demo</span>
+              <span>Hỗ trợ mở khóa tay nếu quên ghi mã đơn khi CK</span>
+              <span>Cấp lại lượt tải nếu rớt mạng làm đứt quãng</span>
+              <span>Hướng dẫn cách giải nén và chạy file trên máy</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 02: Hướng dẫn mua code tự động -->
+      <section class="section-container" id="guide">
+        <div class="section-tag">02 • HƯỚNG DẪN MUA CODE</div>
+        <h2 class="section-title">Quy trình mua &amp; nhận file tự động</h2>
+        <p class="section-sub">
+          Chỉ mất khoảng 15 giây cho toàn bộ quá trình từ lúc chọn mẫu đến khi
+          file .ZIP tải thẳng về máy.
+        </p>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <div class="step-num">Bước 1</div>
+            <h4>Chọn mẫu &amp; Áp mã giảm giá</h4>
+            <p>
+              Tại trang chủ kho code, nhập voucher (nếu có) vào ô
+              <strong>Mã giảm giá</strong> rồi bấm <strong>Áp dụng</strong>. Sau
+              đó bấm <strong>Mua ngay</strong> ở bộ code bạn chọn.
+            </p>
+          </div>
+
+          <div class="process-step">
+            <div class="step-num">Bước 2</div>
+            <h4>Lưu Mã đơn &amp; Mã PIN 4 số</h4>
+            <p>
+              Cửa sổ thanh toán hiện ra sẽ hiển thị
+              <strong>Mã đơn (VD: VANH...)</strong> và
+              <strong>Mã PIN (4 số)</strong>. Hãy chụp màn hình lại để tra cứu
+              hoặc tải lại khi cần.
+            </p>
+          </div>
+
+          <div class="process-step">
+            <div class="step-num">Bước 3</div>
+            <h4>Quét mã VietQR</h4>
+            <p>
+              Dùng App Ngân hàng quét trực tiếp mã QR trên màn hình để hệ thống
+              tự điền chính xác <strong>Số tiền</strong> và
+              <strong>Nội dung chuyển khoản</strong>.
+            </p>
+          </div>
+
+          <div class="process-step">
+            <div class="step-num">Bước 4</div>
+            <h4>Nhận file .ZIP sau 3 giây</h4>
+            <p>
+              Chuyển khoản xong, quay lại trang web: nút
+              <strong>Tải Code (.ZIP)</strong> sẽ tự động mở khóa ngay trên màn
+              hình (mỗi đơn có 3 lượt tải trong 24h).
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 03: Xử lý khi gặp lỗi -->
+      <section class="section-container" id="troubleshoot">
+        <div class="section-tag">03 • XỬ LÝ SỰ CỐ</div>
+        <h2 class="section-title">Hướng dẫn xử lý khi gặp lỗi</h2>
+        <p class="section-sub">
+          Các tình huống thường gặp nhất và cách khắc phục ngay lập tức:
+        </p>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-info">
+              <div class="project-meta">TÌNH HUỐNG 1 • MUA TRÊN ĐIỆN THOẠI</div>
+              <h3 class="project-title">
+                Đã chuyển khoản xong nhưng chưa thấy nút tải file?
+              </h3>
+              <p class="project-desc">
+                • <strong>Cách 1:</strong> Sau khi chuyển khoản trên App Ngân
+                hàng xong, bạn vuốt quay lại trình duyệt web (Safari/Chrome) và
+                đợi 2–3 giây, trạng thái sẽ tự chuyển sang màu xanh và hiện nút
+                <strong>"Tải Code (.ZIP)"</strong> ngay trên cửa sổ thanh
+                toán.<br />
+                • <strong>Cách 2:</strong> Nếu lỡ tắt mất tab trình duyệt, bạn
+                vào lại kho code, mở mục <strong>"Tra cứu đơn hàng"</strong>
+                trên thanh menu, nhập <strong>Mã đơn (VANH...)</strong> và
+                <strong>Mã PIN 4 số</strong> (hoặc chọn trong lịch sử đơn gần
+                đây trên máy) để lấy lại link tải ngay lập tức.
+              </p>
+              <div class="project-footer">
+                <div class="project-stack">
+                  <span>Tự động nhận diện</span>
+                  <span>Tra cứu 24/7</span>
+                </div>
+                <a
+                  href="https://shopcodevanh.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >
+                  Vào Kho Code &amp; Tra cứu đơn
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-info">
+              <div class="project-meta">
+                TÌNH HUỐNG 2 • SAI NỘI DUNG / QUÊN MÃ PIN / HẾT LƯỢT TẢI
+              </div>
+              <h3 class="project-title">
+                Quên ghi mã đơn khi chuyển khoản hoặc quên mất Mã PIN 4 số?
+              </h3>
+              <p class="project-desc">
+                • Nếu bạn chuyển khoản thủ công nên quên ghi mã
+                <code>VANH...</code> vào nội dung chuyển khoản, hệ thống tự động
+                sẽ chưa thể khớp đơn ngay.<br />
+                • Bạn chỉ cần chụp
+                <strong>Ảnh biên lai chuyển khoản thành công</strong> kèm
+                <strong>Tên bộ code</strong> gửi qua
+                <strong>Zalo (0388.838.940)</strong>. Mình sẽ bấm duyệt đơn trên
+                hệ thống hoặc gửi trực tiếp file code cho bạn!
+              </p>
+              <div class="project-footer">
+                <div class="project-stack">
+                  <span>Duyệt đơn thủ công</span>
+                  <span>Cấp lại lượt tải</span>
+                </div>
+                <a
+                  href="https://zalo.me/0388838940"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >
+                  Nhắn Zalo hỗ trợ ngay
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 04: Liên hệ trực tiếp -->
+      <section class="section-container" id="contact">
+        <div class="section-tag">04 • LIÊN HỆ TRỰC TIẾP</div>
+        <h2 class="section-title">Kênh hỗ trợ &amp; Liên hệ công việc</h2>
+        <p class="section-sub">
+          Liên hệ trực tiếp với mình qua các kênh chính thức bên dưới để được hỗ
+          trợ đơn hàng và nhận thiết kế website theo yêu cầu:
+        </p>
+
+        <div class="connect-grid">
+          <a
+            href="https://zalo.me/0388838940"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="connect-item featured"
+          >
+            <div class="connect-icon zalo-icon">
+              <i class="fa-solid fa-comment-dots" aria-hidden="true"></i>
+            </div>
+            <div class="connect-details">
+              <strong>Zalo: 0388.838.940 (Trần Việt Anh)</strong>
+              <span
+                >Kênh ưu tiên phản hồi nhanh nhất — Hỗ trợ lỗi đơn hàng &amp;
+                nhận chỉnh sửa web</span
+              >
+            </div>
+            <i
+              class="fa-solid fa-chevron-right arrow-icon"
+              aria-hidden="true"
+            ></i>
+          </a>
+
+          <a
+            href="https://shopcodevanh.vercel.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="connect-item"
+          >
+            <div class="connect-icon shop-icon">
+              <i class="fa-solid fa-store" aria-hidden="true"></i>
+            </div>
+            <div class="connect-details">
+              <strong>Kho Code Tự Động 24/7 (Vanh Love IT)</strong>
+              <span
+                >shopcodevanh.vercel.app — Hệ thống mua &amp; tải source code tự
+                động qua VietQR</span
+              >
+            </div>
+            <i
+              class="fa-solid fa-chevron-right arrow-icon"
+              aria-hidden="true"
+            ></i>
+          </a>
+
+          <a
+            href="https://t.me/vietanhtran"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="connect-item"
+          >
+            <div class="connect-icon tele-icon">
+              <i class="fa-brands fa-telegram" aria-hidden="true"></i>
+            </div>
+            <div class="connect-details">
+              <strong>Telegram: @vietanhtran</strong>
+              <span
+                >Hỗ trợ kỹ thuật, trao đổi source code &amp; công cụ tự động
+                hóa</span
+              >
+            </div>
+            <i
+              class="fa-solid fa-chevron-right arrow-icon"
+              aria-hidden="true"
+            ></i>
+          </a>
+
+          <a
+            href="https://vanhcodes.vercel.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="connect-item"
+          >
+            <div class="connect-icon bio-icon">
+              <i class="fa-solid fa-id-card" aria-hidden="true"></i>
+            </div>
+            <div class="connect-details">
+              <strong>Hồ Sơ &amp; Mạng Xã Hội (VanhCodes)</strong>
+              <span
+                >vanhcodes.vercel.app — Tổng hợp kênh TikTok, Facebook, GitHub
+                &amp; thông tin liên hệ</span
+              >
+            </div>
+            <i
+              class="fa-solid fa-chevron-right arrow-icon"
+              aria-hidden="true"
+            ></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <p>
+          &copy; <span id="copyrightYear">2026</span>
+          <strong>Trần Việt Anh (VanhCodes)</strong>. Hệ thống Kho Code &amp;
+          Hỗ trợ Khách hàng 24/7.
+        </p>
+      </footer>
+    </div>
+
+    <!-- Menu Tìm Nhanh (Ctrl + K) -->
+    <div
+      class="cmd-overlay"
+      id="cmdOverlay"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cmdSearchInput"
+    >
+      <div class="cmd-modal">
+        <div class="cmd-header">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <input
+            type="text"
+            id="cmdSearchInput"
+            placeholder="Nhập mục bạn muốn tìm..."
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <span class="cmd-badge">ESC</span>
+        </div>
+        <div class="cmd-list" id="cmdList" role="listbox">
+          <div
+            class="cmd-item"
+            role="option"
+            data-action="external"
+            data-target="https://shopcodevanh.vercel.app"
+          >
+            <i class="fa-solid fa-store" aria-hidden="true"></i>
+            <span>Vào Kho Source Code Tự Động 24/7</span>
+            <span class="cmd-key">Mở</span>
+          </div>
+          <div
+            class="cmd-item"
+            role="option"
+            data-action="navigate"
+            data-target="#guide"
+          >
+            <i class="fa-solid fa-circle-question" aria-hidden="true"></i>
+            <span>Hướng dẫn mua &amp; nhận code tự động</span>
+            <span class="cmd-key">Xem</span>
+          </div>
+          <div
+            class="cmd-item"
+            role="option"
+            data-action="navigate"
+            data-target="#troubleshoot"
+          >
+            <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
+            <span>Cách xử lý khi gặp lỗi thanh toán / tải file</span>
+            <span class="cmd-key">Xem</span>
+          </div>
+          <div
+            class="cmd-item"
+            role="option"
+            data-action="external"
+            data-target="https://zalo.me/0388838940"
+          >
+            <i class="fa-solid fa-comment-dots" aria-hidden="true"></i>
+            <span>Nhắn Zalo hỗ trợ trực tiếp (0388.838.940)</span>
+            <span class="cmd-key">Zalo</span>
+          </div>
+          <div
+            class="cmd-item"
+            role="option"
+            data-action="external"
+            data-target="https://t.me/vietanhtran"
+          >
+            <i class="fa-brands fa-telegram" aria-hidden="true"></i>
+            <span>Liên hệ qua Telegram (@vietanhtran)</span>
+            <span class="cmd-key">Tele</span>
+          </div>
+          <div
+            class="cmd-item"
+            role="option"
+            data-action="external"
+            data-target="https://vanhcodes.vercel.app"
+          >
+            <i class="fa-solid fa-id-card" aria-hidden="true"></i>
+            <span>Trang Bio &amp; Mạng xã hội VanhCodes</span>
+            <span class="cmd-key">Mở</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
